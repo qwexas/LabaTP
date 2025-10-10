@@ -8,7 +8,7 @@ def read_int(per):
 a = read_int("первое целое число: ")
 b = read_int("второе целое число: ")
 print("Написал:", a, b)
-summ = a + b
+summ = a - b
 prod = a * b
-print(f"результат сложения: {summ}")
+print(f"результат разность: {summ}")
 print(f"результат умножения: {prod}")
